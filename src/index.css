@@ -1,0 +1,61 @@
+:root {
+  --bg-color: #ffffff;
+  --text-color: #213547;
+  --button-bg: #f9f9f9;
+  --button-hover: #d1d1d1;
+  --link-color: #646cff;
+  --link-hover: #747bff;
+}
+
+[data-theme="dark"] {
+  --bg-color: #242424;
+  --text-color: #ffffffde;
+  --button-bg: #1a1a1a;
+  --button-hover: #333;
+  --link-color: #646cff;
+  --link-hover: #535bf2;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+button {
+  background-color: var(--button-bg);
+}
+
+button:hover {
+  background-color: var(--button-hover);
+}
+
+a {
+  color: var(--link-color);
+}
+a:hover {
+  color: var(--link-hover);
+}
+
+body.light {
+  --bg-color: #ffffff;
+  --text-color: #000000;
+  --card-bg: #f0f0f0;
+  --button-bg: #e0e0e0;
+  --navbar-bg: #1a1a2e;
+  --navbar-text: #ffffff;
+}
+
+body.dark {
+  --bg-color: #1a1a1a;
+  --text-color: #ffffff;
+  --card-bg: #2a2a2a;
+  --button-bg: #333333;
+  --navbar-bg: #1a1a2e;
+  --navbar-text: #ffffff;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
